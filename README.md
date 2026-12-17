@@ -1,60 +1,30 @@
-# Hi, I'm Roberto 👋
+# Roberto
 
-**Full-Stack Developer (TypeScript / Python)** based in Brazil 🇧🇷 — building production systems for the public sector.
+Full-stack developer (TypeScript, Python) at DETRAN-SP, working remotely from Brazil.
 
-I took an unusual road into software: a degree in Psychology, years designing solutions in **low-code (Power Apps)**, and then a deliberate transition into professional development. Today I'm the sole developer of a full-stack access control system used by a São Paulo state government agency — frontend, backend, architecture, and deployment.
+I started out as a state traffic agent, picked up Power Apps to fix problems I kept running into, and eventually moved into proper software development. I have a Psychology degree too, which help me shapes how I talk to and understand users needs.
 
-That path gave me something I consider my biggest strength: I don't just write code, I **understand users, business needs, and the problem behind the ticket** — then design and ship the solution end to end.
+## What I work with
 
----
+- **Frontend:** React, TypeScript, Vite, Tailwind, shadcn/ui, TanStack Query
+- **Backend:** Python, SQLAlchemy, JWT auth, REST APIs
+- **Ops:** Docker, SQL Server, retry/circuit-breaker patterns
+- **Habits:** ADRs, Conventional Commits, AI-assisted workflows, Data Engineering
 
-## 🔧 What I work with
+## Projects
 
-**Frontend:** React 18 · TypeScript · Vite · Tailwind CSS · shadcn/ui · TanStack Query · React Router · Zod · MSW
+**SSO (Organic Security System)**: visitor access control for the DETRAN-SP headquarters. I'm the only developer, so I handled the React frontend, the Python backend, SQL Server, Docker and deployment. The source is private, so I wrote a case study covering the architecture and the decisions behind it.
 
-**Backend:** Python · SQLAlchemy · httpx · JWT authentication · REST APIs · structured logging
+**Power Platform portfolio**: before moving to code, I built and maintained 25+ Power Apps in production for ~2,900 users (~250 daily), some on databases over 400k records, plus a Power BI dashboard tracking usage across all of them.
 
-**Reliability & Ops:** Circuit breaker / retry / timeout patterns · Docker · SQL Server · CI-friendly workflows
+**Dungeons of Praesidium**: a turn-based dungeon crawler for Android, built in Godot 4. Version 1.5 is out, and a few features are saved for v2.
 
-**Practices:** Architecture Decision Records (ADRs) · Conventional Commits · small verifiable increments · AI-assisted (agentic) development workflows
+## Now
 
----
+Exploring AI-assisted development, writing about going from low-code to pro-code, and open to remote roles (LATAM-friendly time zones).
 
-## 📌 Featured work
+## Contact
 
-### 🏛️ Case Study — Organic Security System (SSO)
-*Visitor access control platform for a state government agency (São Paulo, Brazil)*
+[LinkedIn](https://www.linkedin.com/in/robertopbarros/) · roberto.barros@live.com
 
-Solo-built, end to end: React + TypeScript frontend, Python backend with JWT auth and resilience patterns (circuit breaker, retry, timeout), SQL Server, Docker, structured logging, and documented architecture decisions (ADRs).
-
-The source is proprietary, so I wrote a full technical case study covering the architecture, key decisions, and lessons learned.
-
-### ⚡ Low-Code at Scale — Power Platform Portfolio
-*25+ business applications for a state government agency*
-
-Before moving into pro-code, I designed, built, and maintained a portfolio of **25+ Power Apps in production**, serving **~2,900 users** with **~250 daily active users** and backing databases of **up to 400k+ records** — covering document workflows, penalty processing, driver-related processes, and internal services. I also built the Power BI dashboard that monitors usage across the entire portfolio.
-
-This is where I learned the discipline that carries into my pro-code work: understanding the business area first, designing for real users, and owning systems end to end.
-
-### 🎮 Dungeons of Praesidium
-*Turn-based dungeon crawler RPG for Android — Godot 4 / GDScript*
-
-A shipped personal project (v1.5): turn-based combat with visual feedback, dungeon map, inventory, shop, save/load system, difficulty scaling, custom UI theme, and Android export. Built with strict scope discipline — planned slices, small commits, features deliberately deferred to v2.
-
----
-
-## 🌱 Currently
-
-- Deepening **agentic development** workflows (AI-assisted engineering, done deliberately)
-- Writing about the **low-code → pro-code transition** — what Power Apps taught me about real software
-- Open to **remote international opportunities** (LATAM-friendly time zones)
-
----
-
-## 📫 Contact
-
-- LinkedIn: [Click here](https://www.linkedin.com/in/robertopbarros/)
-- Email: [roberto.barros@live.com](mailto:roberto.barros@live.com)
-- Portfolio: coming soon
-
-*Languages: Portuguese (native) · English (professional working proficiency)*
+Portuguese (native), English (professional working proficiency)
